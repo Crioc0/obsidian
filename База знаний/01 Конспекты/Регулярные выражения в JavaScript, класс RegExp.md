@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Регулярные выражения]]"
-repeat: spaced every 1862 hours
-due_at: 2027-02-11T06:00:00.000+03:00
+repeat: spaced every 1380 hours
+due_at: 2027-01-26T06:00:00.000+03:00
 ---
 
 # Регулярные выражения в JavaScript, класс RegExp

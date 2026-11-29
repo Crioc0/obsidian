@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Язык регулярных выражений]]"
-repeat: spaced every 877 hours
-due_at: 2026-12-30T06:00:00.000+03:00
+repeat: spaced every 660 hours
+due_at: 2026-12-27T06:00:00.000+03:00
 ---
 
 # Управляющие последовательности (escape sequences)

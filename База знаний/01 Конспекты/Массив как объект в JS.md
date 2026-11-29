@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Объекты в JS]]"
-repeat: spaced every 1142 hours
-due_at: 2026-11-29T06:00:00.000+03:00
+repeat: spaced every 1716 hours
+due_at: 2027-02-09T06:00:00.000+03:00
 ---
 
 # Массив как объект в JS
