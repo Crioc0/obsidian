@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Символы и строки]]"
-repeat: spaced every 716 hours
-due_at: 2026-12-02T06:00:00.000+03:00
+repeat: spaced every 1074 hours
+due_at: 2027-01-17T06:00:00.000+03:00
 ---
 
 # Кодовые страницы (codepage)

@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Типизированные массивы JS]]"
-repeat: spaced every 2750 hours
-due_at: 2026-12-01T06:00:00.000+03:00
+repeat: spaced every 4122 hours
+due_at: 2027-05-24T06:00:00.000+03:00
 ---
 
 # ArrayBuffer
