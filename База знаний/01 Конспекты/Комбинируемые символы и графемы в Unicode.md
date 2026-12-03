@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Юникод (Unicode)]]"
-repeat: spaced every 716 hours
-due_at: 2026-12-02T06:00:00.000+03:00
+repeat: spaced every 1434 hours
+due_at: 2027-02-01T06:00:00.000+03:00
 ---
 
 # Комбинируемые символы и графемы в Unicode
