@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Тип number и стандарт IEEE 754]]"
-repeat: spaced every 2844 hours
-due_at: 2026-12-03T06:00:00.000+03:00
+repeat: spaced every 4265 hours
+due_at: 2027-05-30T06:00:00.000+03:00
 ---
 # number в двоичном виде
 
