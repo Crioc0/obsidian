@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Итераторы]]"
-repeat: spaced every 740 hours
-due_at: 2026-12-04T06:00:00.000+03:00
+repeat: spaced every 1098 hours
+due_at: 2027-01-19T06:00:00.000+03:00
 ---
 
 # Итераторы как основа API
