@@ -5,8 +5,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[Сегменты памяти]]"
-repeat: spaced every 2030 hours
-due_at: 2026-12-16T06:00:00.000+03:00
+repeat: spaced every 3039 hours
+due_at: 2027-04-28T06:00:00.000+03:00
 ---
 
 # Сегмент памяти стек (stack)

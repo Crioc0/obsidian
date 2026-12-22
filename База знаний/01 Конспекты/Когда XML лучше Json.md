@@ -4,8 +4,8 @@ tags:
 created: 2026-01-24
 related:
   - "[[XML]]"
-repeat: spaced every 2173 hours
-due_at: 2026-12-17T06:00:00.000+03:00
+repeat: spaced every 3255 hours
+due_at: 2027-05-07T06:00:00.000+03:00
 ---
 
 # Когда XML лучше Json
